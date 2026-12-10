@@ -282,26 +282,6 @@ python3 -m agents.main --yolo
   -> 原子切换生效版本；可 history / rollback
 ```
 
-核心文件：
-
-```text
-agents/agent.py
-agents/online_skill_evolution.py
-agents/skills.py
-agents/skill_evolution.py
-agents/skill_benchmark.py
-agents/skill_release.py
-```
-
-审计产物：
-
-```text
-.bear/skill-evolution/usage.jsonl
-.bear/skill-evolution/online_provenance.jsonl
-.bear/skill-evolution/online_skill_provenance.json
-.bear/skill-evolution/skill_usage_stats.json
-.bear/skill-evolution/releases/
-```
 
 ## 更多文档
 
