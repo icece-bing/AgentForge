@@ -1,0 +1,14 @@
+{
+  "suite": "agentforge-review-v2-20261104",
+  "source_sha256": "a5372b5ea741c79499d9520a7dfa6f491b317a97b65b12370fddbc66f779c87b",
+  "created": "2026-11-04",
+  "groups": 18,
+  "dev_groups": 6,
+  "test_groups": 12,
+  "dev_cases": 12,
+  "test_cases": 24,
+  "origin": "Independently authored synthetic scenarios with explicit input contracts. Not production PRs or third-party blind evaluation.",
+  "freeze_policy": "Never rewrite this suite after model exposure. Rubric edits retain the same holdout ledger identity.",
+  "label_policy": "One reference per root cause; accepted lines/categories fixed before model calls. Extra/missing findings fail.",
+  "generation_visibility": "Only diff, context, shared rubric and JSON schema enter requests; references and witnesses do not."
+}
